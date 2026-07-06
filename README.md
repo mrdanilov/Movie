@@ -1,38 +1,30 @@
-# cinephile
+##  О проекте
+DenMovie — это учебный проект SPA (Single Page Application) для просмотра информации о фильмах и сериалах. 
+Проект реализован на **Vue 3** с использованием **Pinia** для управления состоянием и **Vue Router**
 
-This template should help get you started developing with Vue 3 in Vite.
+##  Основной функционал
+- **Каталог:** Просмотр фильмов и сериалов с фильтрацией.
+- **Авторизация:** Система входа/регистрации с использованием модального окна (UX-ориентированный подход).
+- **Безопасность:** Защищенные маршруты (Admin, Profile) с проверкой ролей.
+- **Интернационализация:** Переключение языков (RU/EN).
+- **Адаптивность:** Полностью адаптивный интерфейс (бургер-меню для мобильных устройств).
 
-## Recommended IDE Setup
+##  Технологический стек
+- **Frontend:** Vue 3 (Composition API, `<script setup>`)
+- **State Management:** Pinia
+- **Routing:** Vue Router
+- **Styling:** SCSS (использование миксинов для анимаций)
+- **Tooling:** Vite
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+##  Архитектурные особенности
+- **Auth Flow:** Реализована централизованная авторизация через Pinia Store, что обеспечивает реактивное обновление интерфейса (автоматическое переключение кнопок в Navbar).
+- **Navigation Guards:** Использование `beforeEnter` для разграничения доступа к админ-панели и профилю пользователя.
+- **Модульность:** Разделение логики на компоненты (Pages, UI-компоненты) и хранилища (Stores).
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-bun install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-bun dev
-```
-
-### Compile and Minify for Production
-
-```sh
-bun run build
-```
+##  Как запустить проект
+1. Клонируй репозиторий:
+   `git clone [https://github.com/mrdanilov/Movie.git]`
+2. Установи зависимости:
+   `npm install` / `bun install`
+3. Запусти сервер разработки:
+   `npm run dev`/ `bun run dev`
